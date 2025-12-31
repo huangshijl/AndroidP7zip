@@ -1,1 +1,1 @@
-include ':app', ':libp7zip'
+rootProject.name = "libp7zip"
